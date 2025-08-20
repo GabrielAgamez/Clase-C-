@@ -1,0 +1,14 @@
+C:\Users\Usuario\OneDrive\Escritorio\Ejemplos c#\bin\Debug\net9.0\Ejemplos c#.exe
+C:\Users\Usuario\OneDrive\Escritorio\Ejemplos c#\bin\Debug\net9.0\Ejemplos c#.deps.json
+C:\Users\Usuario\OneDrive\Escritorio\Ejemplos c#\bin\Debug\net9.0\Ejemplos c#.runtimeconfig.json
+C:\Users\Usuario\OneDrive\Escritorio\Ejemplos c#\bin\Debug\net9.0\Ejemplos c#.dll
+C:\Users\Usuario\OneDrive\Escritorio\Ejemplos c#\bin\Debug\net9.0\Ejemplos c#.pdb
+C:\Users\Usuario\OneDrive\Escritorio\Ejemplos c#\obj\Debug\net9.0\Ejemplos c#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\OneDrive\Escritorio\Ejemplos c#\obj\Debug\net9.0\Ejemplos c#.AssemblyInfoInputs.cache
+C:\Users\Usuario\OneDrive\Escritorio\Ejemplos c#\obj\Debug\net9.0\Ejemplos c#.AssemblyInfo.cs
+C:\Users\Usuario\OneDrive\Escritorio\Ejemplos c#\obj\Debug\net9.0\Ejemplos c#.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\OneDrive\Escritorio\Ejemplos c#\obj\Debug\net9.0\Ejemplos c#.dll
+C:\Users\Usuario\OneDrive\Escritorio\Ejemplos c#\obj\Debug\net9.0\refint\Ejemplos c#.dll
+C:\Users\Usuario\OneDrive\Escritorio\Ejemplos c#\obj\Debug\net9.0\Ejemplos c#.pdb
+C:\Users\Usuario\OneDrive\Escritorio\Ejemplos c#\obj\Debug\net9.0\Ejemplos c#.genruntimeconfig.cache
+C:\Users\Usuario\OneDrive\Escritorio\Ejemplos c#\obj\Debug\net9.0\ref\Ejemplos c#.dll
